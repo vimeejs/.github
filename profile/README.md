@@ -21,8 +21,9 @@ vimee is a **framework-agnostic, pure-function Vim engine** with zero runtime de
 |---------|-------------|-----|
 | [`@vimee/core`](https://github.com/vimeejs/vimee/tree/main/packages/core) | Headless Vim engine with pure function API | [![npm](https://img.shields.io/npm/v/@vimee/core)](https://www.npmjs.com/package/@vimee/core) |
 | [`@vimee/react`](https://github.com/vimeejs/vimee/tree/main/packages/react) | React `useVim` hook | [![npm](https://img.shields.io/npm/v/@vimee/react)](https://www.npmjs.com/package/@vimee/react) |
-| [`@vimee/plugin-textarea`](https://github.com/vimeejs/vimee/tree/main/packages/plugin-textarea) | Attach Vim to any textarea | [![npm](https://img.shields.io/npm/v/@vimee/plugin-textarea)](https://www.npmjs.com/package/@vimee/plugin-textarea) |
 | [`@vimee/shiki-editor`](https://github.com/vimeejs/vimee/tree/main/packages/shiki-editor) | Vim editor with Shiki syntax highlighting | [![npm](https://img.shields.io/npm/v/@vimee/shiki-editor)](https://www.npmjs.com/package/@vimee/shiki-editor) |
+| [`@vimee/plugin-textarea`](https://github.com/vimeejs/vimee/tree/main/packages/plugin-textarea) | Attach Vim to any textarea | [![npm](https://img.shields.io/npm/v/@vimee/plugin-textarea)](https://www.npmjs.com/package/@vimee/plugin-textarea) |
+| [`@vimee/plugin-monaco`](https://github.com/vimeejs/vimee/tree/main/packages/plugin-monaco) | Attach Vim to Monaco Editor | [![npm](https://img.shields.io/npm/v/@vimee/plugin-monaco)](https://www.npmjs.com/package/@vimee/plugin-monaco) |
 | [`@vimee/testkit`](https://github.com/vimeejs/vimee/tree/main/packages/testkit) | Test utilities for Vim operations | [![npm](https://img.shields.io/npm/v/@vimee/testkit)](https://www.npmjs.com/package/@vimee/testkit) |
 
 ## Repositories
