@@ -24,6 +24,7 @@ vimee is a **framework-agnostic, pure-function Vim engine** with zero runtime de
 | [`@vimee/shiki-editor`](https://github.com/vimeejs/vimee/tree/main/packages/shiki-editor) | Vim editor with Shiki syntax highlighting | [![npm](https://img.shields.io/npm/v/@vimee/shiki-editor)](https://www.npmjs.com/package/@vimee/shiki-editor) |
 | [`@vimee/plugin-textarea`](https://github.com/vimeejs/vimee/tree/main/packages/plugin-textarea) | Attach Vim to any textarea | [![npm](https://img.shields.io/npm/v/@vimee/plugin-textarea)](https://www.npmjs.com/package/@vimee/plugin-textarea) |
 | [`@vimee/plugin-monaco`](https://github.com/vimeejs/vimee/tree/main/packages/plugin-monaco) | Attach Vim to Monaco Editor | [![npm](https://img.shields.io/npm/v/@vimee/plugin-monaco)](https://www.npmjs.com/package/@vimee/plugin-monaco) |
+| [`@vimee/plugin-codemirror`](https://github.com/vimeejs/vimee/tree/main/packages/plugin-codemirror) | Attach Vim to CodeMirror 6 | [![npm](https://img.shields.io/npm/v/@vimee/plugin-codemirror)](https://www.npmjs.com/package/@vimee/plugin-codemirror) |
 | [`@vimee/testkit`](https://github.com/vimeejs/vimee/tree/main/packages/testkit) | Test utilities for Vim operations | [![npm](https://img.shields.io/npm/v/@vimee/testkit)](https://www.npmjs.com/package/@vimee/testkit) |
 
 ## Repositories
